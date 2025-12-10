@@ -1,0 +1,23 @@
+button {
+  padding: 20px;
+  background-color: rgb(209, 243, 243);
+  border-radius: 15px;
+  border: none;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+button.active {
+  background-color: rgb(168, 246, 168);
+  transform: scale(1.05);
+}
+
+.btnCont {
+  margin-top: 20px;
+  margin-left: 20px;
+  display: flex;
+  gap: 10px;
+}

@@ -1,0 +1,61 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.calcContainer {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.calcBtnsList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.calcBtnsList > :last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+
+.calc {
+  align-items: center;
+  display: grid;
+  justify-content: center;
+  background: rgba(173, 156, 156, 0.662);
+}
+
+.inptCalcField {
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 25px;
+}
+
+.operandSect {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.operandBtn {
+  display: flex;
+}
+.operandSect li {
+  padding: 20px;
+}
+
+li {
+  list-style: none;
+  padding: 20px;
+  background: rgb(206, 206, 228);
+  border-radius: 10px;
+  user-select: none;
+  transition: all ease-in-out 0.3s;
+  margin: 3px;
+}
+
+li:hover {
+  background: rgb(158, 158, 173);
+  transform: scale(1.03);
+  cursor: pointer;
+}
